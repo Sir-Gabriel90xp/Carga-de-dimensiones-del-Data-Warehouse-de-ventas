@@ -1,0 +1,14 @@
+SQLite 3.46.1
+P01 Carga inicial: nuevas=6, modificadas=0, sin cambios=0, escrituras=6
+  FactVentas: 6 filas | 10 unidades | RD$ 8,200.00 | FK: 0
+P02 Recarga idéntica: nuevas=0, modificadas=0, sin cambios=6, escrituras=0
+  FactVentas: 6 filas | 10 unidades | RD$ 8,200.00 | FK: 0
+P03 Lote nuevo: nuevas=1, modificadas=0, sin cambios=0, escrituras=1
+  FactVentas: 7 filas | 12 unidades | RD$ 9,600.00 | FK: 0
+P04 Repetición del lote: nuevas=0, modificadas=0, sin cambios=1, escrituras=0
+  FactVentas: 7 filas | 12 unidades | RD$ 9,600.00 | FK: 0
+P05 Corrección de venta: nuevas=0, modificadas=1, sin cambios=0, escrituras=1
+  FactVentas: 7 filas | 13 unidades | RD$ 10,300.00 | FK: 0
+P06 Rechazo: Medidas inválidas; destino intacto; FK: 0
+RESULTADO: 6/6 pruebas aprobadas
+Datos nuevos y correcciones: ficticios, exclusivamente para pruebas.
